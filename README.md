@@ -19,7 +19,7 @@ Only clone or download the repo if you know what you do!
 
 ## Changelog
 
-### Unreleased
+### Version 1.1.0
 
 - Update for 7 Days to Die V3.4 and OcbPinRecipes Version 1.1.0
 - Allow scrolling on the ingredient icons and buttons of a pin
