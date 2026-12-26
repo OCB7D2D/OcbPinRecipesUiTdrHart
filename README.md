@@ -1,4 +1,4 @@
-# Alternative UI for OCB Pin Recipes Mod - 7 Days to Die (V1.0 exp) Addon
+# Alternative UI for OCB Pin Recipes Mod - 7 Days to Die (V3.4) Addon
 
 This needs [OCB Pin Recipes Mod][1] installed in order to work. It will
 change the UI for better readability. Based on work done by [tdrhart][2]
@@ -18,6 +18,11 @@ Otherwise please use one of the [official releases][6] here.
 Only clone or download the repo if you know what you do!
 
 ## Changelog
+
+### Unreleased
+
+- Update for 7 Days to Die V3.4 and OcbPinRecipes Version 1.1.0
+- Allow scrolling on the ingredient icons and buttons of a pin
 
 ### Version 0.9.1
 
